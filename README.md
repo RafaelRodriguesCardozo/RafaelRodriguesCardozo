@@ -32,7 +32,7 @@ usuario:
 
 <img align="right" width="280" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="dev icon"/>
 
-- 🔭 Atualmente aprimorando habilidades em **React, Node.js e MySQL**
+- 🔭 Atualmente aprimorando habilidades em **React, TypeScript, Bootstrap, Node.js, Postgressql, MySQL, Git, GitHub e AWS**
 - 🌱 Aprendendo a construir APIs REST mais robustas e integradas a bancos de dados
 - 👯 Aberto a colaborar em projetos fullstack
 - 💬 Me pergunte sobre **React, JavaScript, Node.js e MySQL**
@@ -72,11 +72,11 @@ usuario:
 <a href="https://github.com/rafael101003/PhantomSystem">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=PhantomSystem&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
 </a>
-<a href="https://github.com/rafael101003/tela_de_login">
+<a href="https://github.com/RafaelRodriguesCardozo/ERP-System">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=tela_de_login&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
 </a>
 
-<a href="https://github.com/rafael101003/Theme_Switch">
+<a href="https://github.com/RafaelRodriguesCardozo/Gestao-de-vendas">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=theme-switch&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
 </a>
 
