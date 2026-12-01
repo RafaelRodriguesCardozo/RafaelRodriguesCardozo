@@ -1,182 +1,115 @@
 <div align="center">
 
-<!-- ===================== BANNER PRINCIPAL — BOOT DO SISTEMA ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SYSTEM%20ONLINE&fontSize=42&fontColor=00fff2&fontAlignY=38&animation=fadeIn&desc=INITIALIZING%20PROFILE%20OF%20RafaelRodriguesCardozo...&descAlignY=58&descSize=16&descAlign=50" width="100%"/>
+<img width="100%" alt="Seiji Team — Software & Automation" src="https://capsule-render.vercel.app/api?type=waving&color=0:100B21,50:392366,100:2563EB&height=180&section=header&text=SEIJI%20TEAM&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=Software%20%26%20Automation&descAlignY=65&descSize=16" />
 
-<!-- ===================== TYPING ANIMATION ===================== -->
-<a href="https://github.com/RafaelRodriguesCardozo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FFF2&center=true&vCenter=true&random=false&width=650&lines=%3E+Inicializando+n%C3%BAcleo...+%5BOK%5D;%3E+Carregando+perfil%3A+rafael101003.exe;%3E+Bem-vindo+ao+meu+terminal_;%3E+Desenvolvedor+J%C3%BAnior+Fullstack" alt="Typing SVG" />
-</a>
+# Rafael Rodrigues
 
-<br/>
+**Desenvolvedor de Software Júnior | Full Stack · Desktop · Automação**
 
-![Perfil](https://komarev.com/ghpvc/?username=rafael101003&label=VISITANTES&color=0d1117&style=for-the-badge&labelColor=00fff2)
-![Status](https://img.shields.io/badge/STATUS-ONLINE-39ff14?style=for-the-badge&labelColor=0d1117)
-![Location](https://img.shields.io/badge/LOCALIZA%C3%87%C3%83O-BRASIL-bd00ff?style=for-the-badge&labelColor=0d1117)
+Construindo soluções para gestão empresarial, integração de dados e produtividade.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-rodrigues-2395882ab)
+[![GitHub](https://img.shields.io/badge/GitHub-312E81?style=flat-square&logo=github&logoColor=white)](https://github.com/RafaelRodriguesCardozo)
+[![E-mail](https://img.shields.io/badge/Contato-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:rafael.avare3000@gmail.com)
 
 </div>
 
-<br/>
+## 01 / Sobre mim
 
-<!-- ===================== SOBRE MIM ===================== -->
-## `01.` SOBRE MIM
+Sou desenvolvedor de software em evolução profissional, com foco na construção de aplicações que resolvem problemas reais. Desenvolvo projetos web, desktop e mobile, explorando integração entre sistemas, bancos de dados e automação de processos.
 
-```yaml
-usuario:
-  nome: "Rafael Rodrigues da Silva"
-  cargo: "Desenvolvedor Júnior Fullstack"
-  localizacao: "Brasil"
-  foco_atual: "Aprofundar conhecimentos em React, Node.js e bancos de dados relacionais"
-  status: "Em constante evolução e aprendizado"
-```
+Minha atuação em projetos pessoais inclui gestão financeira e comercial, conciliação bancária, APIs REST e aplicações com armazenamento local. Busco aprimorar continuamente a arquitetura, a segurança, a experiência do usuário e a confiabilidade das soluções que construo.
 
-<img align="right" width="280" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="dev icon"/>
+A **Seiji Team** é a identidade que estou desenvolvendo para reunir minhas ferramentas e projetos de software.
 
-- 🔭 Atualmente aprimorando habilidades em **React, TypeScript, Bootstrap, Node.js, Postgressql, MySQL, Git, GitHub e AWS**
-- 🌱 Aprendendo a construir APIs REST mais robustas e integradas a bancos de dados
-- 👯 Aberto a colaborar em projetos fullstack
-- 💬 Me pergunte sobre **React, JavaScript, Node.js e MySQL**
-- ⚡ Fun fact: comecei transformando pequenos scripts de estudo em projetos reais
+## 02 / Projetos em destaque
 
-<br clear="right"/>
+### SJFinance — Gestão financeira e conciliação bancária
 
----
+`Python` · `SQLite` · `PySide6` · `FluentQt` · `scikit-learn`
 
-<!-- ===================== TECH STACK ===================== -->
-## `02.` TECH STACK
+Sistema desktop para gestão de pendências financeiras, importação de extratos, conciliação bancária, revisão de agrupamentos, auditoria e emissão de relatórios. O projeto explora aprendizado de máquina local e possui histórico de versões, testes e automação de builds Windows.
+
+**Status:** desenvolvimento e homologação · Repositório privado.
+
+### SJorçamentos — Gestão comercial
+
+`React` · `Node.js` · `Express` · `SQLite`
+
+Aplicação para gestão de vendas, orçamentos, catálogo de produtos e acompanhamento de pedidos, com histórico e controle de valores monetários em centavos.
+
+**Status:** desenvolvimento · Repositório privado.
+
+### SJorçamentos Mobile — Gestão comercial offline-first
+
+`TypeScript` · `React` · `Capacitor` · `SQLite`
+
+Aplicativo Android com persistência local para catálogo, pedidos e orçamentos. A sincronização com a aplicação desktop pela rede local faz parte da evolução planejada do projeto.
+
+**Status:** MVP local · Sincronização em desenvolvimento planejado · Repositório privado.
+
+### [Call System](https://github.com/RafaelRodriguesCardozo/Call_system) — Gestão de chamados
+
+`React` · `TypeScript` · `Node.js` · `Express` · `MySQL`
+
+Plataforma full stack de suporte técnico com autenticação JWT, controle de acesso por funções e gerenciamento do ciclo de vida dos chamados.
+
+### [PhantomSystem](https://github.com/RafaelRodriguesCardozo/PhantomSystem) — Orçamentos de assistência técnica
+
+`React` · `Vite` · `Bootstrap`
+
+Aplicação web responsiva para simulação de serviços de manutenção de hardware, cálculo de orçamentos e integração com WhatsApp.
+
+### [Projeto Web CTE](https://github.com/RafaelRodriguesCardozo/projetowebcte) — Desenvolvimento colaborativo
+
+`HTML` · `CSS` · `JavaScript` · `Git`
+
+Projeto acadêmico de site institucional, com foco em acessibilidade, responsividade, organização de código e colaboração em equipe.
+
+## 03 / Tecnologias e ferramentas
 
 <div align="center">
 
-![](https://skillicons.dev/icons?i=js,react,vite,nodejs,mysql&theme=dark)
+<img alt="Python, TypeScript, JavaScript, HTML, CSS" src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark" />
+<br />
+<img alt="React, Vite, Node.js, Express, Bootstrap" src="https://skillicons.dev/icons?i=react,vite,nodejs,express,bootstrap&theme=dark" />
+<br />
+<img alt="SQLite, PostgreSQL, MySQL, Supabase" src="https://skillicons.dev/icons?i=sqlite,postgres,mysql,supabase&theme=dark" />
+<br />
+<img alt="Git, GitHub, GitHub Actions, VS Code, Linux" src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux&theme=dark" />
 
 </div>
 
-<br/>
+| Área | Tecnologias aplicadas ou exploradas |
+| --- | --- |
+| Frontend | React, TypeScript, JavaScript, Vite, Bootstrap |
+| Backend | Python, Node.js, Express, APIs REST |
+| Desktop e mobile | Tkinter, CustomTkinter, PySide6, FluentQt, Capacitor |
+| Dados | SQLite, PostgreSQL, MySQL, Supabase |
+| Machine Learning | scikit-learn; exploração de River e OR-Tools |
+| Engenharia e distribuição | Git, GitHub Actions, PyInstaller |
 
-<!-- ===================== FERRAMENTAS ===================== -->
-## `03.` FERRAMENTAS UTILIZADAS
+## 04 / Foco de evolução
 
-<div align="center">
+- Arquitetura de software e separação de responsabilidades.
+- Testes automatizados, regressão e qualidade de código.
+- Segurança de aplicações e gerenciamento de credenciais.
+- Sincronização offline-first, transações e integridade de dados.
+- CI/CD, infraestrutura, observabilidade e distribuição de aplicações.
+- Automação de processos e contribuições open source.
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+## 05 / Seiji Team
 
-</div>
+> Software, automação e ferramentas para transformar processos em soluções práticas.
 
----
-
-<!-- ===================== PROJETOS EM CARDS ===================== -->
-## `04.` PROJETOS EM DESTAQUE
-
-<div align="center">
-
-<a href="https://github.com/rafael101003/PhantomSystem">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=PhantomSystem&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
-</a>
-<a href="https://github.com/RafaelRodriguesCardozo/ERP-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=tela_de_login&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
-</a>
-
-<a href="https://github.com/RafaelRodriguesCardozo/Gestao-de-vendas">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafael101003&repo=theme-switch&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9&icon_color=bd00ff" />
-</a>
-
-</div>
-
-#### 📌 Detalhes dos projetos
-
-| Projeto | Descrição |
-|---|---|
-| **PhantomSystem** | Site de simulação de orçamentos para manutenção e assistência de hardware de computadores. Possui uma API REST feita em **Node.js**, integrada a um banco **PostgreSQL** hospedado no **Supabase**. |
-| **tela_de_login** | Sistema de validação simples feito em **JavaScript**, que salva usuário e senha no `localStorage` do navegador. Projeto feito para fins de estudo. |
-| **theme_switch** | Botão de alternância de tema (claro/escuro) que salva a preferência do usuário. |
+A Seiji Team é uma iniciativa pessoal em construção, voltada à consolidação dos meus projetos sob uma identidade comum. O objetivo é disponibilizar documentação, demonstrações e versões dos produtos conforme sua evolução.
 
 ---
 
-<!-- ===================== OBJETIVOS EM FORMATO DE TERMINAL ===================== -->
-## `05.` OBJETIVOS ATUAIS
-
-```bash
-rafael101003@github:~$ cat objetivos_2026.txt
-
-[✔] Aprender React (Vite) na prática
-[✔] Construir APIs REST com Node.js
-[✔] Integrar aplicações a bancos de dados (MySQL / PostgreSQL)
-[ ] Aprofundar conhecimentos em arquitetura backend
-[ ] Evoluir de desenvolvedor júnior para pleno
-[ ] Contribuir com projetos open-source
-
-rafael101003@github:~$ echo $STATUS
->> "Em constante evolução_"
-```
-
----
-
-<!-- ===================== GITHUB STATS ===================== -->
-## `06.` ESTATÍSTICAS
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rafael101003&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&icon_color=bd00ff&text_color=c9d1d9&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafael101003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00fff2&text_color=c9d1d9" />
+**Construir. Validar. Evoluir.**
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=rafael101003&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFF2&fire=BD00FF&currStreakLabel=00FFF2" />
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rafael101003&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00fff2&line=bd00ff&point=ffffff&area=true" />
-
-</div>
-
----
-
-<!-- ===================== GITHUB TROPHIES ===================== -->
-## `07.` CONQUISTAS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rafael101003&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" />
-
-</div>
-
----
-
-<!-- ===================== CODE CASCADE / CONTRIBUTION SNAKE ===================== -->
-## `08.` FLUXO DE CONTRIBUIÇÕES
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rafael101003/rafael101003/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
-> ⚙️ Essa animação é gerada automaticamente pela GitHub Action **[Platane/snk](https://github.com/Platane/snk)**. Configure-a no repositório `rafael101003/rafael101003` para que o arquivo `github-contribution-grid-snake-dark.svg` seja publicado na branch `output`.
-
----
-
-<!-- ===================== REDES SOCIAIS ===================== -->
-## `09.` CONECTE-SE COMIGO
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-rodrigues-2395882ab)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RafaelRodriguesCardozo)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.avare3000@gmail.com)
-
-</div>
-
----
-
-<!-- ===================== RODAPÉ ===================== -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
-<sub>⚡ *"Não é sobre saber tudo, é sobre nunca parar de construir."* ⚡</sub>
-
-<br/>
-
-`SISTEMA ENCERRADO` • Obrigado pela visita, <b>volte sempre.</b>
+[GitHub](https://github.com/RafaelRodriguesCardozo) · [LinkedIn](https://www.linkedin.com/in/rafael-rodrigues-2395882ab) · [Contato](mailto:rafael.avare3000@gmail.com)
 
 </div>
