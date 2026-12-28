@@ -40,14 +40,6 @@ Aplicação para gestão de vendas, orçamentos, catálogo de produtos e acompan
 
 **Status:** desenvolvimento · Repositório privado.
 
-### SJorçamentos Mobile — Gestão comercial offline-first
-
-`TypeScript` · `React` · `Capacitor` · `SQLite`
-
-Aplicativo Android com persistência local para catálogo, pedidos e orçamentos. A sincronização com a aplicação desktop pela rede local faz parte da evolução planejada do projeto.
-
-**Status:** MVP local · Sincronização em desenvolvimento planejado · Repositório privado.
-
 ### [Call System](https://github.com/RafaelRodriguesCardozo/Call_system) — Gestão de chamados
 
 `React` · `TypeScript` · `Node.js` · `Express` · `MySQL`
